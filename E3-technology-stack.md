@@ -24,7 +24,7 @@ This page contains the info about the technologies we are using at the departmen
 
 - **[PyG][pyg].** PyG is a library built upon PyTorch to easily write and train Graph Neural Networks for a wide range of applications related to structured data.
 
-- **[QMiner][qminer] (currently not maintained).** Analytic platform for real-time large-scale streams containing structured and unstructured data. Developed at the E3 department. 
+- **[QMiner][qminer].** Analytic platform for real-time large-scale streams containing structured and unstructured data. Developed at the E3 department. 
 
 
 ## Databases
