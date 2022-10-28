@@ -1,1 +1,80 @@
-Initial E3 technology page.
+This page contains the info about the technologies we are using at the department. 
+
+### Main Goals
+- To use technology that is known to the majority of the E3 team
+- To use technology such that other team members can help and/or mainain the code
+
+**While some of the items are prefered over others (depicted with the ✨ icon), these are just guidelines to achieve the above mentioned goals.**
+
+## Programming Languages
+
+- ✨Python
+- NodeJS, Javascript, Typescript
+- C++
+
+## ML Libraries
+
+- **✨[Scikit-learn][scikit-learn].** Scikit-learn is a free software machine learning library for the Python programming language. It features various classification, regression and clustering algorithms including support-vector machines, ...
+
+- **✨[Pytorch][pytorch].** PyTorch is a machine learning framework based on the Torch library, used for applications such as computer vision and natural language processing, originally developed by Meta AI and now part of the Linux Foundation umbrella.
+
+- **[TensorFlow][tensorflow].** TensorFlow is a free and open-source software library for machine learning and artificial intelligence. It can be used across a range of tasks but has a particular focus on training and inference of deep neural networks.
+
+- **[HuggingFace][huggingface].** It is most notable for its Transformers library built for natural language processing applications and its platform that allows users to share machine learning models and datasets.
+
+- **[PyG][pyg].** PyG is a library built upon PyTorch to easily write and train Graph Neural Networks for a wide range of applications related to structured data.
+
+- **[QMiner][qminer]** (currently not maintained). Analytic platform for real-time large-scale streams containing structured and unstructured data. Developed at the E3 department. 
+
+
+## Databases
+
+- **✨[PostgreSQL][postgresql].** PostgreSQL, also known as Postgres, is a free and open-source relational database management system emphasizing extensibility and SQL compliance.
+
+- **[Redis][redis].** Redis is an in-memory data structure store, used as a distributed, in-memory key–value database, cache and message broker, with optional durability.
+
+- **[InfluxDB][influxdb].** InfluxDB is an open-source time series database developed by the company InfluxData. It is written in the Go programming language for storage and retrieval of time series data in fields such as operations monitoring, application metrics, Internet of Things sensor data, and real-time analytics.
+
+- **[TimescaleDB][timescaledb].** TimescaleDB expands PostgreSQL for time series and analytics. Handle relentless streams of time-series data with the performance, scalability, and usability that your application needs.
+
+- **[Apache Kafka][kafka].** Apache Kafka is a distributed event store and stream-processing platform. It is an open-source system developed by the Apache Software Foundation written in Java and Scala. The project aims to provide a unified, high-throughput, low-latency platform for handling real-time data feeds.
+
+## Services
+
+- **[Elasticsearch][elasticsearch].** Elasticsearch is a search engine based on the Lucene library. It provides a distributed, multitenant-capable full-text search engine with an HTTP web interface and schema-free JSON documents.
+
+- **[Kibana][kibana].** Kibana is a source-available data visualization dashboard software for Elasticsearch, whose free and open source successor in OpenSearch is OpenSearch Dashboards.
+
+
+## Frontend Development
+
+- **✨[React][react].** React is a free and open-source front-end JavaScript library for building user interfaces based on UI components.
+
+- **[Angular][angular].** Angular is a TypeScript-based free and open-source web application framework led by the Angular Team at Google and by a community of individuals and corporations.
+
+## Design
+
+- **✨[Figma][figma].** Figma is a collaborative web application for interface design, with additional offline features enabled by desktop applications for macOS and Windows.
+
+<!-- links -->
+[scikit-learn]: https://scikit-learn.org/stable/
+[pytorch]: https://pytorch.org/
+[tensorflow]: https://www.tensorflow.org/
+[huggingface]: https://huggingface.co/
+[qminer]: https://github.com/qminer/qminer
+[pyg]: https://www.pyg.org/
+
+[postgresql]: https://www.postgresql.org/
+[redis]: https://redis.io/
+[influxdb]: https://www.influxdata.com/products/influxdb-overview/
+[timescaledb]: https://www.timescale.com/
+[kafka]: https://kafka.apache.org/
+[elasticsearch]: https://www.elastic.co/elasticsearch/
+[kibana]: https://www.elastic.co/kibana/
+
+[react]: https://reactjs.org/
+[angular]: https://angular.io/
+[figma]: https://www.figma.com/
+
+
+
