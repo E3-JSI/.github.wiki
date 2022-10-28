@@ -1,6 +1,6 @@
 This page contains the info about the technologies we are using at the department. 
 
-### Main Goals
+**Main Goals**
 - To use technology that is known to the majority of the E3 team
 - To use technology such that other team members can help and/or mainain the code
 
