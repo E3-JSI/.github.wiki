@@ -56,6 +56,14 @@ This page contains the info about the technologies we are using at the departmen
 
 - **✨[Figma][figma].** It is a collaborative web application for interface design, with additional offline features enabled by desktop applications for macOS and Windows.
 
+## Reports
+
+- **✨[LaTeX][latex]; [Overleaf][overleaf].** LaTeX is a high-quality typesetting system; it includes features designed for the production of technical and scientific documentation. LaTeX is the de facto standard for the communication and publication of scientific documents.
+
+- **[Microsoft Word][word].** Microsoft Word is a word processing software developed by Microsoft.
+
+
+
 <!-- links -->
 [python]: https://www.python.org/
 [conda]: https://docs.conda.io/en/latest/
@@ -81,7 +89,9 @@ This page contains the info about the technologies we are using at the departmen
 
 [react]: https://reactjs.org/
 [angular]: https://angular.io/
+
 [figma]: https://www.figma.com/
 
-
-
+[latex]: https://www.latex-project.org/
+[overleaf]: https://www.overleaf.com/
+[word]: https://www.microsoft.com/en-us/microsoft-365/word
